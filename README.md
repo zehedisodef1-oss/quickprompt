@@ -36,12 +36,12 @@ $ cat error.log | qp "What's causing this error?"
 
 ```bash
 # Clone and install
-git clone https://github.com/zehedisodef1-oss/quickprompt.git
+git clone https://github.com/zehedisode/quickprompt.git
 cd quickprompt
 pip install -e .
 
 # Or install directly
-pip install git+https://github.com/zehedisodef1-oss/quickprompt.git
+pip install git+https://github.com/zehedisode/quickprompt.git
 ```
 
 ### Quick Setup
@@ -174,7 +174,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-**Made with ⚡ by [zehedisodef1-oss](https://github.com/zehedisodef1-oss)**
+**Made with ⚡ by [zehedisode](https://github.com/zehedisode)**
 
 If you find QuickPrompt useful, consider giving it a ⭐!
 

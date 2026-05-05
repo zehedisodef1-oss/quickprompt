@@ -10,7 +10,7 @@ setup(
     description="⚡ Lightning-fast AI prompts from your terminal",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/zehedisodef1-oss/quickprompt",
+    url="https://github.com/zehedisode/quickprompt",
     packages=find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",
